@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.24+commit.e11b9ed9"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/BEP20Token.sol": "SafeMath"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/BEP20Token.sol": {
+			"keccak256": "0x97cd55a679e70bd64d9783309baac87113824fb7dbbc850eb9c8df2212bd5db5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f25771e9e5a71195c7f0de0fec9fa2aa17406d2a215e5700aa1b82d78036df24",
+				"dweb:/ipfs/QmVuPvzLXDJWhdgcqCRFpCwJ1rj2chT96uTkRWfBq89urd"
+			]
+		}
+	},
+	"version": 1
+}
